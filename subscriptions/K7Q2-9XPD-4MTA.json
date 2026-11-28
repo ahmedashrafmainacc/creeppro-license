@@ -1,1 +1,14 @@
-tJ8Eta2xiMgHRwD15s6ueCuSn+8ER4gxpq7eIS7A+a4=
+{
+  "payload": {
+    "key": "K7Q2-9XPD-4MTA",
+    "status": "active",
+    "expires": "2026-12-28",
+    "shop": "محل تجريبي",
+    "plan": "شهري",
+    "price": 0,
+    "currency": "ج.م",
+    "message": "",
+    "issued": "2026-11-28"
+  },
+  "signature": "7X45+dMwkLaRXlh+Yr3DMHnqRyeRLtvjDSiRC4kGKuXvrwm+GVs3t66PCW9nt1iDtzpRrxM0+ZUx3aqO/NqYCA=="
+}
