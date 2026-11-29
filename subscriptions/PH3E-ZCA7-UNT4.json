@@ -1,0 +1,15 @@
+{
+  "payload": {
+    "key": "PH3E-ZCA7-UNT4",
+    "status": "active",
+    "expires": "2099-12-31",
+    "shop": "new creep",
+    "plan": "مدى الحياة",
+    "price": 0,
+    "device": "783D-FBE8-3F82",
+    "currency": "ج.م",
+    "message": "",
+    "issued": "2026-11-29"
+  },
+  "signature": "QQYHr7eeeRrtqD5Vqui9u9KTlxj4PDwORTgsDp3hTBgNBxNu9AOjrPSyd+3Tr0sfgP7EQHjE0mbMbB92V0NTBg=="
+}
