@@ -1,0 +1,15 @@
+{
+  "payload": {
+    "key": "ZTU6-5D9L-ZY53",
+    "status": "active",
+    "expires": "2099-12-31",
+    "shop": "King Wich",
+    "plan": "مدى الحياة",
+    "price": 0,
+    "device": "EA3F-BC79-6701",
+    "currency": "ج.م",
+    "message": "",
+    "issued": "2026-12-01"
+  },
+  "signature": "akwGQgirftM/MWZpAydSSmE+r5T7h1Sye4IfAZAXJzknEn3W3fX6f6vzfTFTV2sXV96uT+p/Rtf0Rz6Jrc7NDA=="
+}
